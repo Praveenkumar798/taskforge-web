@@ -1,10 +1,27 @@
 # TaskForge Web
 
+<div align="center">
+
+**Responsive task management**
+
+[![Developer](https://img.shields.io/badge/Developer-Praveen%20Kumar-2563EB?style=for-the-badge&logo=github)](https://github.com/Praveenkumar798)
+
+</div>
+
+## Architecture at a glance
+
+```mermaid
+flowchart LR
+ A[React components] --> B[Context state]
+ B --> C[localStorage]
+```
+
+
 A responsive task management single-page application built as part of a Software Engineering Intern assignment.
 
 ## 🚀 Live Demo
 
-> [Deployed link will be added here]
+> [Hosted web client](https://taskforge-web-chi.vercel.app) (availability not verified).
 
 ## ✨ Features
 
@@ -75,3 +92,10 @@ npm run build
 ## 📝 License
 
 MIT
+
+
+## Deployment review checklist
+
+- Use synthetic demo data and environment variables for credentials.
+- Review dependencies and access controls before public deployment.
+- Run documented setup and tests before releasing changes.
